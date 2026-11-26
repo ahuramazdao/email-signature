@@ -1,0 +1,27 @@
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:{{czcionka}};color:{{kolor_tekst}}">
+<tr>
+<td valign="top" style="padding:0 14px 0 0">
+<img src="{{zdjecie}}" width="{{zdjecie_w}}" height="{{zdjecie_h}}" alt="{{imie_nazwisko}}" style="display:block;width:{{zdjecie_w}}px;height:{{zdjecie_h}}px;border:0;border-radius:8px" />
+</td>
+<td valign="top" style="padding:0 0 0 14px;border-left:3px solid {{kolor_akcent}}">
+<p style="margin:0;font-size:19px;line-height:24px;font-weight:bold;color:{{kolor_tekst}}">{{imie_nazwisko}}</p>
+<p style="margin:0 0 10px;font-size:13px;line-height:18px;color:{{kolor_szary}}">{{stanowisko}}, {{firma}}</p>
+<p style="margin:0 0 3px;font-size:13px;line-height:19px;color:{{kolor_szary}}">tel. <a href="tel:{{telefon_link}}" style="color:{{kolor_tekst}};font-weight:bold;text-decoration:none">{{telefon}}</a>{{#whatsapp}} · <a href="https://wa.me/{{whatsapp_wa}}" style="color:{{kolor_tekst}};text-decoration:none">WhatsApp</a>{{/whatsapp}}</p>
+<p style="margin:0 0 3px;font-size:13px;line-height:19px;color:{{kolor_szary}}">e-mail <a href="mailto:{{email}}" style="color:{{kolor_tekst}};font-weight:bold;text-decoration:none">{{email}}</a></p>
+<p style="margin:0;font-size:13px;line-height:19px;color:{{kolor_szary}}">www <a href="https://{{www}}" style="color:{{kolor_link}};font-weight:bold;text-decoration:none">{{www}}</a></p>
+{{#social_html}}<p style="margin:10px 0 0;font-size:12px;line-height:18px;color:{{kolor_szary}}">{{social_html}}</p>{{/social_html}}
+</td>
+</tr>
+{{#logo}}<tr>
+<td colspan="2" style="padding:14px 0 0">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;border-top:1px solid {{kolor_linia}}">
+<tr>
+<td valign="middle" style="padding:12px 16px 0 0">
+<img src="{{logo}}" width="{{logo_w}}" height="{{logo_h}}" alt="{{firma}}" style="display:block;width:{{logo_w}}px;height:{{logo_h}}px;border:0" />
+</td>
+{{#haslo}}<td valign="middle" style="padding:12px 0 0;font-size:12px;line-height:17px;color:{{kolor_szary}}">{{haslo}}</td>{{/haslo}}
+</tr>
+</table>
+</td>
+</tr>{{/logo}}
+</table>

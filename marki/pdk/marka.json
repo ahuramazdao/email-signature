@@ -1,0 +1,22 @@
+{
+  "nazwa": "Programy Dla Klubów",
+  "solodeck": {
+    "pelna": "PDK",
+    "krotka": "PDK SHORT"
+  },
+  "dane": {
+    "stanowisko": "Założyciel i Manager",
+    "firma": "Programy Dla Klubów",
+    "telefon": "798690557",
+    "email": "piotr@programydlaklubow.pl",
+    "www": "programydlaklubow.pl",
+    "liczba_dotacje": "29 mln zł",
+    "liczba_kluby": "700+",
+    "liczba_rekord": "200 000 zł"
+  },
+  "obrazki": {
+    "zdjecie": "https://media.programydlaklubow.pl/stopka/piotr-bak.jpg",
+    "logo": "https://media.programydlaklubow.pl/stopka/pdk-logo.png",
+    "sygnet": "https://media.programydlaklubow.pl/stopka/pdk-sygnet.png"
+  }
+}

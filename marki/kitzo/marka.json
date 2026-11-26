@@ -1,0 +1,34 @@
+{
+  "nazwa": "Kitzo",
+  "solodeck": {
+    "pelna": "Kitzo Piotr"
+  },
+  "warianty_z_wzoru": [
+    "krotka"
+  ],
+  "dane": {
+    "stanowisko": "Założyciel Kitzo",
+    "stanowisko_krotkie": "Założyciel Kitzo",
+    "firma": "Kitzo",
+    "telefon": "730209608",
+    "email": "hey@kitzo.pl",
+    "www": "kitzo.pl",
+    "haslo": "Aplikacja do wizualizacji nadruków"
+  },
+  "obrazki": {
+    "zdjecie": "https://kitzo.pl/stopka/piotr-bak-okragle.png",
+    "zdjecie_male": "https://kitzo.pl/stopka/piotr-bak-okragle.png",
+    "logo": "https://kitzo.pl/stopka/kitzo-logo.png",
+    "ikona_instagram": "https://kitzo.pl/stopka/instagram.png",
+    "ikona_facebook": "https://kitzo.pl/stopka/facebook.png",
+    "ikona_linkedin": "https://kitzo.pl/stopka/linkedin.png",
+    "ikona_youtube": "https://kitzo.pl/stopka/youtube.png"
+  },
+  "styl": {
+    "czcionka": "Arial,Helvetica,sans-serif",
+    "kolor_tekst": "#121518",
+    "kolor_szary": "#5F6871",
+    "kolor_akcent": "#2CBFE0",
+    "kolor_link": "#0B7A96"
+  }
+}

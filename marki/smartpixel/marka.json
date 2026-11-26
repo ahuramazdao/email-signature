@@ -1,0 +1,28 @@
+{
+  "nazwa": "Smart Pixel",
+  "solodeck": {
+    "pelna": "Smart Pixel"
+  },
+  "warianty_z_wzoru": [
+    "krotka"
+  ],
+  "dane": {
+    "stanowisko": "Właściciel",
+    "firma": "Smart Pixel",
+    "telefon": "730209608",
+    "whatsapp": "730209608",
+    "email": "piotr@smartpixel.pl",
+    "www": "smartpixel.pl"
+  },
+  "obrazki": {
+    "zdjecie": "https://www.smartpixel.pl/email/piotr-bak-avatar.jpg",
+    "zdjecie_male": "https://www.smartpixel.pl/email/piotr-bak-avatar.jpg",
+    "logo": "https://www.smartpixel.pl/email/smartpixel-logo.png"
+  },
+  "styl": {
+    "czcionka": "Arial,Helvetica,sans-serif",
+    "kolor_tekst": "#101113",
+    "kolor_szary": "#5C5B57",
+    "kolor_akcent": "#F0391C"
+  }
+}

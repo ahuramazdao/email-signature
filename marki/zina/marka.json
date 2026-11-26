@@ -1,0 +1,20 @@
+{
+  "nazwa": "Zina",
+  "solodeck": {
+    "pelna": "Piotr Bak Zina",
+    "krotka": "ZINA SHORT"
+  },
+  "dane": {
+    "stanowisko": "Przedstawiciel regionalny",
+    "stanowisko_krotkie": "Przedstawiciel Zina",
+    "firma": "Zina",
+    "telefon": "798690557",
+    "whatsapp": "730209608",
+    "email": "p.bak@zina.pl",
+    "www": "zina.pl"
+  },
+  "obrazki": {
+    "zdjecie": "https://katalogzina.programydlaklubow.pl/piotr-bak-zina-pelna.jpg",
+    "zdjecie_male": "https://katalogzina.programydlaklubow.pl/piotr-bak-zina-twarz.jpg"
+  }
+}

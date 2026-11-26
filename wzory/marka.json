@@ -1,0 +1,32 @@
+{
+  "nazwa": "Nazwa firmy",
+  "solodeck": {},
+  "warianty_z_wzoru": ["pelna", "krotka"],
+  "dane": {
+    "stanowisko": "Stanowisko",
+    "stanowisko_krotkie": "",
+    "firma": "Nazwa firmy",
+    "telefon": "730209608",
+    "whatsapp": "",
+    "email": "adres@firma.pl",
+    "www": "firma.pl",
+    "haslo": ""
+  },
+  "obrazki": {
+    "zdjecie": "https://adres-zdjecia-96x96.jpg",
+    "zdjecie_w": 96,
+    "zdjecie_h": 96,
+    "zdjecie_male": "https://adres-zdjecia-twarzy.jpg",
+    "logo": "",
+    "logo_w": 140,
+    "logo_h": 32
+  },
+  "styl": {
+    "czcionka": "Arial,Helvetica,sans-serif",
+    "kolor_tekst": "#111111",
+    "kolor_szary": "#5F6368",
+    "kolor_akcent": "#D7263D",
+    "kolor_linia": "#DCE1E8"
+  },
+  "social": []
+}

@@ -1,0 +1,11 @@
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:{{czcionka}};color:{{kolor_tekst}}">
+<tr>
+{{#zdjecie_male}}<td valign="middle" width="52" style="width:52px;padding:0 12px 0 0">
+<img src="{{zdjecie_male}}" width="52" height="52" alt="{{imie_nazwisko}}" style="display:block;width:52px;height:52px;border:0;border-radius:6px" />
+</td>{{/zdjecie_male}}
+<td valign="middle" style="padding:0 0 0 12px;border-left:3px solid {{kolor_akcent}}">
+<p style="margin:0;font-size:14px;line-height:20px;color:{{kolor_szary}}"><strong style="font-size:15px;color:{{kolor_tekst}}">{{imie_nazwisko}}</strong> · {{#stanowisko_krotkie}}{{stanowisko_krotkie}}{{/stanowisko_krotkie}}{{^stanowisko_krotkie}}{{stanowisko}}, {{firma}}{{/stanowisko_krotkie}}</p>
+<p style="margin:0;font-size:13px;line-height:20px;color:{{kolor_szary}}"><a href="tel:{{telefon_link}}" style="color:{{kolor_tekst}};font-weight:bold;text-decoration:none">{{telefon}}</a> · <a href="mailto:{{email}}" style="color:{{kolor_tekst}};text-decoration:none">{{email}}</a> · <a href="https://{{www}}" style="color:{{kolor_link}};font-weight:bold;text-decoration:none">{{www}}</a></p>
+</td>
+</tr>
+</table>
